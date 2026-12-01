@@ -90,6 +90,10 @@ namespace Deribit.Net.Objects.Models
         [JsonPropertyName("volume")]
         public decimal Volume { get; set; }
 
+        /// <summary>[<c>volume_notional</c>] 24-hour volume in the instrument's quote currency.</summary>
+        [JsonPropertyName("volume_notional")]
+        public decimal? VolumeNotional { get; set; }
+
         [JsonPropertyName("volume_usd")]
         public decimal? VolumeUsd { get; set; }
 
